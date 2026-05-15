@@ -1,0 +1,15 @@
+{
+    "mcpServers": {
+      "weather": {
+        "command": "python",
+        "args": [
+            "run",
+            "--with",
+            "mcp[cli]",
+            "mcp",
+            "run",
+          "C:\\Users\\srina\\OneDrive\\Documents\\MCP CODE\\MCPSCRATCH\\mcpscratch\\server\\weather.py"
+        ]
+      }
+    }
+  }
